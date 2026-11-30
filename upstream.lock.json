@@ -3,103 +3,103 @@
   "skills": {
     "adaptyv": {
       "source": "scientific",
-      "path": "scientific-skills/adaptyv",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/adaptyv",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "aeon": {
       "source": "scientific",
-      "path": "scientific-skills/aeon",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/aeon",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "algorithmic-art": {
       "source": "anthropic",
       "path": "skills/algorithmic-art",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "anndata": {
       "source": "scientific",
-      "path": "scientific-skills/anndata",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/anndata",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "arboreto": {
       "source": "scientific",
-      "path": "scientific-skills/arboreto",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/arboreto",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "astropy": {
       "source": "scientific",
-      "path": "scientific-skills/astropy",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/astropy",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "benchling-integration": {
       "source": "scientific",
-      "path": "scientific-skills/benchling-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/benchling-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "biopython": {
       "source": "scientific",
-      "path": "scientific-skills/biopython",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/biopython",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "bioservices": {
       "source": "scientific",
-      "path": "scientific-skills/bioservices",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/bioservices",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "brand-guidelines": {
       "source": "anthropic",
       "path": "skills/brand-guidelines",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "canvas-design": {
       "source": "anthropic",
       "path": "skills/canvas-design",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "cellxgene-census": {
       "source": "scientific",
-      "path": "scientific-skills/cellxgene-census",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/cellxgene-census",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "cirq": {
       "source": "scientific",
-      "path": "scientific-skills/cirq",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/cirq",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "cobrapy": {
       "source": "scientific",
-      "path": "scientific-skills/cobrapy",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/cobrapy",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "dask": {
       "source": "scientific",
-      "path": "scientific-skills/dask",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/dask",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "datamol": {
       "source": "scientific",
-      "path": "scientific-skills/datamol",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/datamol",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "deepchem": {
       "source": "scientific",
-      "path": "scientific-skills/deepchem",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/deepchem",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "deeptools": {
       "source": "scientific",
-      "path": "scientific-skills/deeptools",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/deeptools",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "diffdock": {
       "source": "scientific",
-      "path": "scientific-skills/diffdock",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/diffdock",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "dnanexus-integration": {
       "source": "scientific",
-      "path": "scientific-skills/dnanexus-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/dnanexus-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "doc-coauthoring": {
       "source": "anthropic",
@@ -108,358 +108,358 @@
     },
     "esm": {
       "source": "scientific",
-      "path": "scientific-skills/esm",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/esm",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "etetoolkit": {
       "source": "scientific",
-      "path": "scientific-skills/etetoolkit",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/etetoolkit",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "exploratory-data-analysis": {
       "source": "scientific",
-      "path": "scientific-skills/exploratory-data-analysis",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/exploratory-data-analysis",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "flowio": {
       "source": "scientific",
-      "path": "scientific-skills/flowio",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/flowio",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "fluidsim": {
       "source": "scientific",
-      "path": "scientific-skills/fluidsim",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/fluidsim",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "frontend-design": {
       "source": "anthropic",
       "path": "skills/frontend-design",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "geniml": {
       "source": "scientific",
-      "path": "scientific-skills/geniml",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/geniml",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "geopandas": {
       "source": "scientific",
-      "path": "scientific-skills/geopandas",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/geopandas",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "get-available-resources": {
       "source": "scientific",
-      "path": "scientific-skills/get-available-resources",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/get-available-resources",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "gget": {
       "source": "scientific",
-      "path": "scientific-skills/gget",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/gget",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "gtars": {
       "source": "scientific",
-      "path": "scientific-skills/gtars",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/gtars",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "histolab": {
       "source": "scientific",
-      "path": "scientific-skills/histolab",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/histolab",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "hypogenic": {
       "source": "scientific",
-      "path": "scientific-skills/hypogenic",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/hypogenic",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "internal-comms": {
       "source": "anthropic",
       "path": "skills/internal-comms",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "labarchive-integration": {
       "source": "scientific",
-      "path": "scientific-skills/labarchive-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/labarchive-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "lamindb": {
       "source": "scientific",
-      "path": "scientific-skills/lamindb",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/lamindb",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "latchbio-integration": {
       "source": "scientific",
-      "path": "scientific-skills/latchbio-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/latchbio-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "matchms": {
       "source": "scientific",
-      "path": "scientific-skills/matchms",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/matchms",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "matlab": {
       "source": "scientific",
-      "path": "scientific-skills/matlab",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/matlab",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "matplotlib": {
       "source": "scientific",
-      "path": "scientific-skills/matplotlib",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/matplotlib",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "mcp-builder": {
       "source": "anthropic",
       "path": "skills/mcp-builder",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "medchem": {
       "source": "scientific",
-      "path": "scientific-skills/medchem",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/medchem",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "modal": {
       "source": "scientific",
-      "path": "scientific-skills/modal",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/modal",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "molfeat": {
       "source": "scientific",
-      "path": "scientific-skills/molfeat",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/molfeat",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "networkx": {
       "source": "scientific",
-      "path": "scientific-skills/networkx",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/networkx",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "neurokit2": {
       "source": "scientific",
-      "path": "scientific-skills/neurokit2",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/neurokit2",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "omero-integration": {
       "source": "scientific",
-      "path": "scientific-skills/omero-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/omero-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "opentrons-integration": {
       "source": "scientific",
-      "path": "scientific-skills/opentrons-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/opentrons-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pathml": {
       "source": "scientific",
-      "path": "scientific-skills/pathml",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pathml",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pennylane": {
       "source": "scientific",
-      "path": "scientific-skills/pennylane",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pennylane",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "polars": {
       "source": "scientific",
-      "path": "scientific-skills/polars",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/polars",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "protocolsio-integration": {
       "source": "scientific",
-      "path": "scientific-skills/protocolsio-integration",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/protocolsio-integration",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pufferlib": {
       "source": "scientific",
-      "path": "scientific-skills/pufferlib",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pufferlib",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pydeseq2": {
       "source": "scientific",
-      "path": "scientific-skills/pydeseq2",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pydeseq2",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pydicom": {
       "source": "scientific",
-      "path": "scientific-skills/pydicom",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pydicom",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pyhealth": {
       "source": "scientific",
-      "path": "scientific-skills/pyhealth",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pyhealth",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pylabrobot": {
       "source": "scientific",
-      "path": "scientific-skills/pylabrobot",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pylabrobot",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pymatgen": {
       "source": "scientific",
-      "path": "scientific-skills/pymatgen",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pymatgen",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pymc": {
       "source": "scientific",
-      "path": "scientific-skills/pymc",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pymc",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pymoo": {
       "source": "scientific",
-      "path": "scientific-skills/pymoo",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pymoo",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pyopenms": {
       "source": "scientific",
-      "path": "scientific-skills/pyopenms",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pyopenms",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pysam": {
       "source": "scientific",
-      "path": "scientific-skills/pysam",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pysam",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pytdc": {
       "source": "scientific",
-      "path": "scientific-skills/pytdc",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pytdc",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "pytorch-lightning": {
       "source": "scientific",
-      "path": "scientific-skills/pytorch-lightning",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/pytorch-lightning",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "qiskit": {
       "source": "scientific",
-      "path": "scientific-skills/qiskit",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/qiskit",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "qutip": {
       "source": "scientific",
-      "path": "scientific-skills/qutip",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/qutip",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "rowan": {
       "source": "scientific",
-      "path": "scientific-skills/rowan",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/rowan",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scanpy": {
       "source": "scientific",
-      "path": "scientific-skills/scanpy",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scanpy",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scholar-evaluation": {
       "source": "scientific",
-      "path": "scientific-skills/scholar-evaluation",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scholar-evaluation",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scientific-brainstorming": {
       "source": "scientific",
-      "path": "scientific-skills/scientific-brainstorming",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scientific-brainstorming",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scientific-visualization": {
       "source": "scientific",
-      "path": "scientific-skills/scientific-visualization",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scientific-visualization",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scikit-bio": {
       "source": "scientific",
-      "path": "scientific-skills/scikit-bio",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scikit-bio",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scikit-learn": {
       "source": "scientific",
-      "path": "scientific-skills/scikit-learn",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scikit-learn",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scikit-survival": {
       "source": "scientific",
-      "path": "scientific-skills/scikit-survival",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scikit-survival",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "scvi-tools": {
       "source": "scientific",
-      "path": "scientific-skills/scvi-tools",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/scvi-tools",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "seaborn": {
       "source": "scientific",
-      "path": "scientific-skills/seaborn",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/seaborn",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "shap": {
       "source": "scientific",
-      "path": "scientific-skills/shap",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/shap",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "simpy": {
       "source": "scientific",
-      "path": "scientific-skills/simpy",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/simpy",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "slack-gif-creator": {
       "source": "anthropic",
       "path": "skills/slack-gif-creator",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "stable-baselines3": {
       "source": "scientific",
-      "path": "scientific-skills/stable-baselines3",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/stable-baselines3",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "statistical-analysis": {
       "source": "scientific",
-      "path": "scientific-skills/statistical-analysis",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/statistical-analysis",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "statsmodels": {
       "source": "scientific",
-      "path": "scientific-skills/statsmodels",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/statsmodels",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "sympy": {
       "source": "scientific",
-      "path": "scientific-skills/sympy",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/sympy",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "theme-factory": {
       "source": "anthropic",
       "path": "skills/theme-factory",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "torchdrug": {
       "source": "scientific",
-      "path": "scientific-skills/torchdrug",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/torchdrug",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "transformers": {
       "source": "scientific",
-      "path": "scientific-skills/transformers",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/transformers",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "umap-learn": {
       "source": "scientific",
-      "path": "scientific-skills/umap-learn",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/umap-learn",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "vaex": {
       "source": "scientific",
-      "path": "scientific-skills/vaex",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/vaex",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     },
     "web-artifacts-builder": {
       "source": "anthropic",
       "path": "skills/web-artifacts-builder",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "webapp-testing": {
       "source": "anthropic",
       "path": "skills/webapp-testing",
-      "commit": "3d59511518591fa82e6cfcf0438d68dd5dad3e76"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
     },
     "zarr-python": {
       "source": "scientific",
-      "path": "scientific-skills/zarr-python",
-      "commit": "8dc57010636835f4dc7d589323fee54590e3ebb4"
+      "path": "skills/zarr-python",
+      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
     }
   }
 }
